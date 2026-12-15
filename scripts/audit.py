@@ -18,6 +18,7 @@ RULES = {
     "local hostname": r"\b[\w.-]+\.(?:lan|local)\b",
 }
 ALLOWED = {".gitignore", "Makefile", "README.md", "SECURITY.md", "LICENSE",
+           "CONTRIBUTING.md", ".github/workflows/macos.yml",
            "examples/config.example.json", "examples/observation.json"}
 TYPES = {"Sources": {".swift", ".c", ".h"}, "Tests": {".swift", ".sh"},
          "docs": {".md"}, "templates": {".md"}, "scripts": {".py", ".sh"}}
