@@ -1,8 +1,8 @@
 # Mirror Journal
 
-**从真实的行为中，认识自己。**
-
 *Know yourself through what you do.*
+
+**从真实的行为中，认识自己。**
 
 Mirror Journal 帮你把日常 AI 对话中的选择和理由记成简短的日记。以后想弄清自己在什么情况下会改变主意，就挑几条记录，和助手一起找例子和反例。
 
